@@ -1,9 +1,4 @@
-# Maven Tutorial for DevOps | Maven Beginner Tutorial
-
-## Video reference for this lecture is the following:
-
-[![Watch the video](https://img.youtube.com/vi/3OKc5y_3wMM/maxresdefault.jpg)](https://www.youtube.com/watch?v=3OKc5y_3wMM&ab_channel=CloudWithVarJosh)
-
+# Maven 
 
 ---
 ## ⭐ Support the Project  
